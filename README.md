@@ -1,4 +1,4 @@
-# AI-NCAAB-Predictor
+# LeAI
 
 This is just something I've been working on. It's not exactly polished and it served more as a learning project than anything to really use. I'd like to say if you find this interesting everything I learned is from Andrej Karpathy's YouTube series on transformers and LLMs, and random Google searches which I Frankensteined together to create this. 
 
