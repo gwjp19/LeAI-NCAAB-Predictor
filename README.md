@@ -5,7 +5,7 @@ This is just something I've been working on. its not exactly polished and it ser
 ## What Each Part Does
 '__init__' - This is where the architecture is created as well as the weights and layers. 
 
-encode - Turns each teams last 30 games into a single summary it ads each games position and uses the first attention layer to compare the games to each other. 
+encode - Turns each teams last 30 games into a single summary it adds each games position and uses the first attention layer to compare the games to each other. 
 
 forward - Makes the prediction uses the second attention layer to compare all the teams playing that day and then adds the skip connection to get one score for each team
 
